@@ -71,6 +71,13 @@ reviewer treats a UI-path diff without them as must-fix. Committed tests
 are the evidence — session walkthroughs and loose screenshots are not.
 Projects without a UI leave both unset; nothing changes for them.
 
+## Run it as a team on Band
+
+`band/` runs Spec, Builder and Reviewer as three agents in one
+[Band](https://docs.band.ai/welcome) chat room. They hand work to each other
+with `@mentions`, and you approve commands and merge from the same room. See
+[band/README.md](band/README.md).
+
 ## Daily rhythm
 
 ```
